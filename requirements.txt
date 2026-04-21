@@ -1,0 +1,11 @@
+pdfplumber
+spacy==3.7.4
+en_core_web_sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.7.0/en_core_web_sm-3.7.0-py3-none-any.whl
+networkx
+matplotlib
+scikit-learn
+torch==2.3.0
+torchvision==0.18.0
+torchaudio==2.3.0
+transformers
+datasets

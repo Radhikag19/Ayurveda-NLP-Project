@@ -1,0 +1,2260 @@
+[
+  {
+    "sentence": "qualities of kapha:\nheavy, cold, soft, unctuousness, sweet, immobile, slimy.",
+    "dosha": "kapha",
+    "relation": "associated_with",
+    "symptoms": [
+      "coldness",
+      "heaviness"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "k, in normal state, is responsible for strength but\nwhen abnormal becomes excretion [ama/ wastes/ mucus].",
+    "dosha": "kapha",
+    "relation": "associated_with",
+    "symptoms": [
+      "congestion"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "perhaps put the above numeration [put into a chart\nformat] next to this chart on doshas covering and diminished.--\nvata\nqualities: (6): roughness, lightness, coldness, hardness, coarseness, non-\nsliminess (and hollow) -\nit is formless and unstable.",
+    "dosha": "vata",
+    "relation": "alleviates",
+    "symptoms": [
+      "dryness",
+      "coldness"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "v has 5 forms, or sectors in the body: prana, udana, samana, vyana and apana\n\ncharacteristics in vitiation: roughness, coldness, lightness, non-sliminess,\nmotion, formlessness, and instability.",
+    "dosha": "vata",
+    "relation": "aggravates",
+    "symptoms": [
+      "dryness",
+      "coldness"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "(taken from pp.376-377,vimanasthana:)\nvata is: rough, light, mobile, abundant, swift, cold, coarse, and non-\nslimy.",
+    "dosha": "vata",
+    "relation": "associated_with",
+    "symptoms": [
+      "dryness",
+      "coldness"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "due to this quality: vata has these attributes:\nroughness rough, undeveloped and short body.",
+    "dosha": "vata",
+    "relation": "associated_with",
+    "symptoms": [
+      "emaciation",
+      "dryness"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "-\nsweet, bitter, astringent and cold measures and application of unction, purgation,\npasting, bath, massage, etc. which alleviate pitta.",
+    "dosha": "pitta",
+    "relation": "alleviates",
+    "symptoms": [
+      "coldness"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "this whole chart- \nkapha\nqualities: heaviness, coldness, softness, unctuousness, sweetness, immobility\n[stability] and sliminess.",
+    "dosha": "kapha",
+    "relation": "associated_with",
+    "symptoms": [
+      "coldness",
+      "heaviness"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "[slow pace/ non-resolving of\nconditions]. -\nk can also produce weakness and depletion disorders:\nemaciation and laxity (non-compactness of the tissues) can be produced\nby vitiated k, as described here:\n“it produces these symptoms: laxity, emaciation, idleness,\nimpotency, ignorance, confusion and other conditions.”",
+    "dosha": "kapha",
+    "relation": "causes",
+    "symptoms": [
+      "emaciation",
+      "weakness"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "-\nhoney is a top remedy for k. -\nkapha is: unctuous, smooth, soft, sweet, “essence” [the best quality of the tissues/\nthe solid part of the body], solid, dull, rigid, heavy, cold, slimy, and clear.",
+    "dosha": "kapha",
+    "relation": "associated_with",
+    "symptoms": [
+      "coldness",
+      "stiffness",
+      "heaviness"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "kapha people have this attribute:\nunctuousness unctuous organs\nsmoothness smooth organs\nsoftness pleasing, delicate and fair organs\nsweetness abundant semen, sexual act and progeny\nnature of essence excellent, compact and stable body\nsolidity all organs well-developed and perfect\ndullness dull in activities, diet, and speech\nrigidity “delayed initiation, irritation, and disorder”\n[delayed irritation?",
+    "dosha": "kapha",
+    "relation": "associated_with",
+    "symptoms": [
+      "stiffness",
+      "heaviness"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": ".3\n5 gulma: v, p, k, sannipata, rakta type\ndisorders of spleen: v, p, k, sannipata, rakta type\ncough: v, p, k, ksata (injury), ksaya (wasting)",
+    "dosha": "pitta",
+    "relation": "associated_with",
+    "symptoms": [
+      "emaciation",
+      "respiratory"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": ".3\n5 gulma: v, p, k, sannipata, rakta type\ndisorders of spleen: v, p, k, sannipata, rakta type\ncough: v, p, k, ksata (injury), ksaya (wasting)",
+    "dosha": "vata",
+    "relation": "associated_with",
+    "symptoms": [
+      "emaciation",
+      "respiratory"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": ".3\n5 gulma: v, p, k, sannipata, rakta type\ndisorders of spleen: v, p, k, sannipata, rakta type\ncough: v, p, k, ksata (injury), ksaya (wasting)",
+    "dosha": "kapha",
+    "relation": "associated_with",
+    "symptoms": [
+      "emaciation",
+      "respiratory"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "dyspnea: maha (major), urdwha (upward), chinna (intermittent), tamaka (bronchial\nasthma), ksudra (minor)\nhiccup: major, deeper, intermittent, minor, dietetic\nthirst: due to v, p, ama, wasting, complication\nvomiting: exposure to undesirable sense objects, v, p, k, sannipatika\nanorexia: v, p, k, sannipata, dislike\nhead diseases: v, p, k, sannipata, krimi (organisms)\nheart diseases: v, p, k, sannipata, krimi (organisms)",
+    "dosha": "pitta",
+    "relation": "associated_with",
+    "symptoms": [
+      "emaciation",
+      "cardiac_disorders",
+      "nausea",
+      "thirst",
+      "respiratory"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "dyspnea: maha (major), urdwha (upward), chinna (intermittent), tamaka (bronchial\nasthma), ksudra (minor)\nhiccup: major, deeper, intermittent, minor, dietetic\nthirst: due to v, p, ama, wasting, complication\nvomiting: exposure to undesirable sense objects, v, p, k, sannipatika\nanorexia: v, p, k, sannipata, dislike\nhead diseases: v, p, k, sannipata, krimi (organisms)\nheart diseases: v, p, k, sannipata, krimi (organisms)",
+    "dosha": "vata",
+    "relation": "associated_with",
+    "symptoms": [
+      "emaciation",
+      "cardiac_disorders",
+      "nausea",
+      "thirst",
+      "respiratory"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "dyspnea: maha (major), urdwha (upward), chinna (intermittent), tamaka (bronchial\nasthma), ksudra (minor)\nhiccup: major, deeper, intermittent, minor, dietetic\nthirst: due to v, p, ama, wasting, complication\nvomiting: exposure to undesirable sense objects, v, p, k, sannipatika\nanorexia: v, p, k, sannipata, dislike\nhead diseases: v, p, k, sannipata, krimi (organisms)\nheart diseases: v, p, k, sannipata, krimi (organisms)",
+    "dosha": "kapha",
+    "relation": "associated_with",
+    "symptoms": [
+      "emaciation",
+      "cardiac_disorders",
+      "nausea",
+      "thirst",
+      "respiratory"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "swelling: v, p, k\nleucoderma: red, coppery, white\ninternal hemorrhage: upper (from upper parts like mouth, nose etc.), lower (from\nlower parts like urethra, anus, vagina), both simultaneously (including hair ducts of\nskin)\n.6\n2 fever: caused by cold and amenable to heat, caused by heat and amenable to cold\nwound: innate",
+    "dosha": "pitta",
+    "relation": "causes",
+    "symptoms": [
+      "skin_disorders",
+      "coldness",
+      "fever",
+      "inflammation",
+      "edema",
+      "burning",
+      "bleeding"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "swelling: v, p, k\nleucoderma: red, coppery, white\ninternal hemorrhage: upper (from upper parts like mouth, nose etc.), lower (from\nlower parts like urethra, anus, vagina), both simultaneously (including hair ducts of\nskin)\n.6\n2 fever: caused by cold and amenable to heat, caused by heat and amenable to cold\nwound: innate",
+    "dosha": "vata",
+    "relation": "causes",
+    "symptoms": [
+      "skin_disorders",
+      "coldness",
+      "fever",
+      "inflammation",
+      "edema",
+      "burning",
+      "bleeding"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "swelling: v, p, k\nleucoderma: red, coppery, white\ninternal hemorrhage: upper (from upper parts like mouth, nose etc.), lower (from\nlower parts like urethra, anus, vagina), both simultaneously (including hair ducts of\nskin)\n.6\n2 fever: caused by cold and amenable to heat, caused by heat and amenable to cold\nwound: innate",
+    "dosha": "kapha",
+    "relation": "causes",
+    "symptoms": [
+      "skin_disorders",
+      "coldness",
+      "fever",
+      "inflammation",
+      "edema",
+      "burning",
+      "bleeding"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "*** symptoms of having plenty of dosas:\nindigestion, anorexia, obesity, paleness, heaviness, exhaustion,\nappearance of boils, urticarial patches and itching, uneasiness, lassitude, fatigue, debility,\nfoul smell, depression, regurgitation of k and p, sleeplessness or over sleep, drowsiness,\nimpotency, intellectual impairment, inauspicious dreams, loss of strength and complexion\neven after saturation with body-promoting nutrients.",
+    "dosha": "pitta",
+    "relation": "associated_with",
+    "symptoms": [
+      "weakness",
+      "insomnia",
+      "skin_disorders",
+      "poor_digestion",
+      "obesity",
+      "excessive_sleep",
+      "heaviness",
+      "nausea"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "*** symptoms of having plenty of dosas:\nindigestion, anorexia, obesity, paleness, heaviness, exhaustion,\nappearance of boils, urticarial patches and itching, uneasiness, lassitude, fatigue, debility,\nfoul smell, depression, regurgitation of k and p, sleeplessness or over sleep, drowsiness,\nimpotency, intellectual impairment, inauspicious dreams, loss of strength and complexion\neven after saturation with body-promoting nutrients.",
+    "dosha": "kapha",
+    "relation": "associated_with",
+    "symptoms": [
+      "weakness",
+      "insomnia",
+      "skin_disorders",
+      "poor_digestion",
+      "obesity",
+      "excessive_sleep",
+      "heaviness",
+      "nausea"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "[produced by the\npurgation]\nacute fever it may not eliminate the unripened dosas and\nmay only vitiate v.\nalcoholism v may obstruct the vital breath in the body of\nthe person wasted by alcohol.",
+    "dosha": "vata",
+    "relation": "causes",
+    "symptoms": [
+      "fever"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "inflicted with tympanitis or blowing v accumulated in the chamber of feces may\n[abdominal bloating] spread further and may cause sudden more\nsevere distension or death.",
+    "dosha": "vata",
+    "relation": "causes",
+    "symptoms": [
+      "bloating"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "uncted, or who has excessively unctuous\n[soft] bowels\nin rough persons or those with rough bowels v may cause stiffness in body parts.",
+    "dosha": "vata",
+    "relation": "causes",
+    "symptoms": [
+      "dryness",
+      "stiffness"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "[indigestion], suppression of urine, helminthiasis, erysipelas, anemia,\nheadache, pain in sides, udavarta, burning sensation in eye and mouth, heart disease,\nvyanga, nilika, oozing from eye, nose and mouth, halimaka, dispnea, cough, jaundice,\napaci, epilepsy, insanity, vatarakta, defects of female genital tract, defects of semen,\ndefects of vision, anorexia, indigestion, vomiting, edema, udararoga etc.",
+    "dosha": "vata",
+    "relation": "associated_with",
+    "symptoms": [
+      "headache",
+      "inflammation",
+      "poor_digestion",
+      "cardiac_disorders",
+      "jaundice",
+      "pain",
+      "edema",
+      "burning",
+      "nausea",
+      "respiratory",
+      "epilepsy"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "purgation should end with expulsion of k (mucus).",
+    "dosha": "kapha",
+    "relation": "associated_with",
+    "symptoms": [
+      "congestion"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "in case of excessive vomiting, there are thirst, mental confusion, fainting,\nvitiation of v, loss of sleep, strength etc.",
+    "dosha": "vata",
+    "relation": "aggravates",
+    "symptoms": [
+      "fainting",
+      "nausea",
+      "thirst"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "if he is ill-purged, there are vitiation of k, p and v, depression of digestive fire,\nheaviness, coryza, drowsiness, vomiting, anorexia and non-carmination of wind.",
+    "dosha": "pitta",
+    "relation": "aggravates",
+    "symptoms": [
+      "excessive_sleep",
+      "heaviness",
+      "nausea"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "if he is ill-purged, there are vitiation of k, p and v, depression of digestive fire,\nheaviness, coryza, drowsiness, vomiting, anorexia and non-carmination of wind.",
+    "dosha": "vata",
+    "relation": "aggravates",
+    "symptoms": [
+      "excessive_sleep",
+      "heaviness",
+      "nausea"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "if he is ill-purged, there are vitiation of k, p and v, depression of digestive fire,\nheaviness, coryza, drowsiness, vomiting, anorexia and non-carmination of wind.",
+    "dosha": "kapha",
+    "relation": "aggravates",
+    "symptoms": [
+      "excessive_sleep",
+      "heaviness",
+      "nausea"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "in case of excessive purgation, disorders due to v caused by diminution of k,\nrakta and p such as numbness, body-ache, exhaustion, trembling etc., sleeplessness,\ndebility, unconsciousness, insanity and hiccup arise.",
+    "dosha": "pitta",
+    "relation": "causes",
+    "symptoms": [
+      "weakness",
+      "insomnia",
+      "numbness",
+      "tremor",
+      "pain",
+      "respiratory",
+      "fainting",
+      "epilepsy"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "in case of excessive purgation, disorders due to v caused by diminution of k,\nrakta and p such as numbness, body-ache, exhaustion, trembling etc., sleeplessness,\ndebility, unconsciousness, insanity and hiccup arise.",
+    "dosha": "vata",
+    "relation": "causes",
+    "symptoms": [
+      "weakness",
+      "insomnia",
+      "numbness",
+      "tremor",
+      "pain",
+      "respiratory",
+      "fainting",
+      "epilepsy"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "in case of excessive purgation, disorders due to v caused by diminution of k,\nrakta and p such as numbness, body-ache, exhaustion, trembling etc., sleeplessness,\ndebility, unconsciousness, insanity and hiccup arise.",
+    "dosha": "kapha",
+    "relation": "causes",
+    "symptoms": [
+      "weakness",
+      "insomnia",
+      "numbness",
+      "tremor",
+      "pain",
+      "respiratory",
+      "fainting",
+      "epilepsy"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "nothing is superior to oleation particularly in\none suffering from v. oil destroying roughness, lightness and coldness of v due to\nunctuousness, heaviness and hotness respectively provides quickly clarity of mind,\nenergy, strength, complexion and corpulence quickly.",
+    "dosha": "vata",
+    "relation": "associated_with",
+    "symptoms": [
+      "heaviness",
+      "coldness",
+      "dryness",
+      "burning"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": ": when in emesis p follows k and in purgation k follows feces and p, the\nperson should be taken as evacuated of the impurity along with the symptoms of:\nemaciation and debility with lightness",
+    "dosha": "pitta",
+    "relation": "associated_with",
+    "symptoms": [
+      "emaciation",
+      "weakness"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": ": when in emesis p follows k and in purgation k follows feces and p, the\nperson should be taken as evacuated of the impurity along with the symptoms of:\nemaciation and debility with lightness",
+    "dosha": "kapha",
+    "relation": "associated_with",
+    "symptoms": [
+      "emaciation",
+      "weakness"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "** if the purgative drug is taken as having: foul smell, exceedingly distasteful,\nplentiful, during indigestion and by one with excited k, it moves upwards.",
+    "dosha": "kapha",
+    "relation": "associated_with",
+    "symptoms": [
+      "poor_digestion"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "* here the physician should not get confused and should administer emesis\nimmediately with sweet drugs if the patient suffers from p fainting and with pungent ones\nif he suffers from k type fainting",
+    "dosha": "pitta",
+    "relation": "associated_with",
+    "symptoms": [
+      "fainting"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "* here the physician should not get confused and should administer emesis\nimmediately with sweet drugs if the patient suffers from p fainting and with pungent ones\nif he suffers from k type fainting",
+    "dosha": "kapha",
+    "relation": "associated_with",
+    "symptoms": [
+      "fainting"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "if during excessive vomiting the patient develops pain in the heart due to v he\nshould be given unctuous, sour and salty regimens and if it is due to p and k, other\nappropriate regimens should be adopted.",
+    "dosha": "pitta",
+    "relation": "associated_with",
+    "symptoms": [
+      "pain",
+      "nausea"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "if during excessive vomiting the patient develops pain in the heart due to v he\nshould be given unctuous, sour and salty regimens and if it is due to p and k, other\nappropriate regimens should be adopted.",
+    "dosha": "vata",
+    "relation": "associated_with",
+    "symptoms": [
+      "pain",
+      "nausea"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "if during excessive vomiting the patient develops pain in the heart due to v he\nshould be given unctuous, sour and salty regimens and if it is due to p and k, other\nappropriate regimens should be adopted.",
+    "dosha": "kapha",
+    "relation": "associated_with",
+    "symptoms": [
+      "pain",
+      "nausea"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "if after taking drug v gets obstructed due to suppression of urges or k it seizes\nthe body parts after evacuation with stiffness, tremors, pricking pain, malaise, cramps and\nchurning pain.",
+    "dosha": "kapha",
+    "relation": "associated_with",
+    "symptoms": [
+      "pain",
+      "weakness",
+      "stiffness",
+      "tremor"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "if after taking drug v gets obstructed due to suppression of urges or k it seizes\nthe body parts after evacuation with stiffness, tremors, pricking pain, malaise, cramps and\nchurning pain.",
+    "dosha": "vata",
+    "relation": "associated_with",
+    "symptoms": [
+      "pain",
+      "weakness",
+      "stiffness",
+      "tremor"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "if a rough or weak patient takes rough purgative drug, it instantly vitiates v and\nthus causes severe complications such as severe stiffness and pain all over the body and\nfainting.",
+    "dosha": "vata",
+    "relation": "causes",
+    "symptoms": [
+      "pain",
+      "fainting",
+      "dryness",
+      "stiffness"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "k and\nthereby obstructs p and v and causes drowsiness, heaviness, exhaustion, debility and\nmalaise.",
+    "dosha": "pitta",
+    "relation": "causes",
+    "symptoms": [
+      "excessive_sleep",
+      "weakness",
+      "heaviness"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "k and\nthereby obstructs p and v and causes drowsiness, heaviness, exhaustion, debility and\nmalaise.",
+    "dosha": "vata",
+    "relation": "causes",
+    "symptoms": [
+      "excessive_sleep",
+      "weakness",
+      "heaviness"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "k and\nthereby obstructs p and v and causes drowsiness, heaviness, exhaustion, debility and\nmalaise.",
+    "dosha": "kapha",
+    "relation": "causes",
+    "symptoms": [
+      "excessive_sleep",
+      "weakness",
+      "heaviness"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "-.3 gastritis, erysipelas, vatarakta,\n0",
+    "dosha": "vata",
+    "relation": "associated_with",
+    "symptoms": [
+      "inflammation",
+      "acidity"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "kapha, and is light, hot and rough.",
+    "dosha": "kapha",
+    "relation": "associated_with",
+    "symptoms": [
+      "dryness"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "lymph, pus, sweat, urine, faeces, pitta -.5\nand kapha; and is rough, cold, and\n light. 0 -.5 again: known by-",
+    "dosha": "pitta",
+    "relation": "associated_with",
+    "symptoms": [
+      "dryness",
+      "coldness"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "lymph, pus, sweat, urine, faeces, pitta -.5\nand kapha; and is rough, cold, and\n light. 0 -.5 again: known by-",
+    "dosha": "kapha",
+    "relation": "associated_with",
+    "symptoms": [
+      "dryness",
+      "coldness"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "-\nkasaya air is pacifying, astringent, union- dries up mouth, causes heart-\n(astringe earth promoting, compressing, healing, ache, flatulence, hindrance in\nnt) absorbing, checking (of discharges); voice, slowing of movement in\npacifies kapha, rakta and pitta; utilizes channels, blackishness,\nthe body fluid, is rough, cold and impotency, gas formation\nslightly light.",
+    "dosha": "pitta",
+    "relation": "causes",
+    "symptoms": [
+      "pain",
+      "dryness",
+      "coldness",
+      "bloating"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "-\nkasaya air is pacifying, astringent, union- dries up mouth, causes heart-\n(astringe earth promoting, compressing, healing, ache, flatulence, hindrance in\nnt) absorbing, checking (of discharges); voice, slowing of movement in\npacifies kapha, rakta and pitta; utilizes channels, blackishness,\nthe body fluid, is rough, cold and impotency, gas formation\nslightly light.",
+    "dosha": "kapha",
+    "relation": "causes",
+    "symptoms": [
+      "pain",
+      "dryness",
+      "coldness",
+      "bloating"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "and roughness, causes vatika\n - disorders like hemiplegia,\n0 spasm, convulsions, facial\nparalysis etc..",
+    "dosha": "vata",
+    "relation": "causes",
+    "symptoms": [
+      "dryness"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "coarseness, liquidity, mobility, hotness and non-interruption are the specific\ncharacters of prthivi, ap, vayu, tejas and akasa respectively.",
+    "dosha": "vata",
+    "relation": "associated_with",
+    "symptoms": [
+      "dryness",
+      "burning"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "in the state of loss of strength and flesh, the diseases like vatavyadhi, epilepsy,\nleprosy, edema, abdominal diseases, gulma, diabetes, phthisis and others become\nincurable and as such should be discarded by the physician.",
+    "dosha": "vata",
+    "relation": "associated_with",
+    "symptoms": [
+      "edema",
+      "epilepsy"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "severe type of vatasthila (stone-like enlargement with predominance of v) quite\naggravated and located in the cardiac region associated with excessive thirst causes\nsudden death.",
+    "dosha": "vata",
+    "relation": "causes",
+    "symptoms": [
+      "splenomegaly",
+      "thirst"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "pathology\nmythical origin of disease\nepidemics [consider moving to it’s own “diseases” chapter]\nharmful actions [over-use of the senses\nthe 3 passages for disease\ngeneral\nsymptoms- of doshas vitiated in dhatus- chart\nnterplay of doshas- chart\nvata sub-types covered by k or p- chart\nby pitta and vata and were attacked first by diseases like fever etc..",
+    "dosha": "pitta",
+    "relation": "aggravates",
+    "symptoms": [
+      "fever"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "pathology\nmythical origin of disease\nepidemics [consider moving to it’s own “diseases” chapter]\nharmful actions [over-use of the senses\nthe 3 passages for disease\ngeneral\nsymptoms- of doshas vitiated in dhatus- chart\nnterplay of doshas- chart\nvata sub-types covered by k or p- chart\nby pitta and vata and were attacked first by diseases like fever etc..",
+    "dosha": "vata",
+    "relation": "aggravates",
+    "symptoms": [
+      "fever"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "pathology\nmythical origin of disease\nepidemics [consider moving to it’s own “diseases” chapter]\nharmful actions [over-use of the senses\nthe 3 passages for disease\ngeneral\nsymptoms- of doshas vitiated in dhatus- chart\nnterplay of doshas- chart\nvata sub-types covered by k or p- chart\nby pitta and vata and were attacked first by diseases like fever etc..",
+    "dosha": "kapha",
+    "relation": "aggravates",
+    "symptoms": [
+      "fever"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "interplay of doshas in diminution of one them:\ndiminished aggravated consequences\ndoshas doshas\nk v v carries p, producing unstable tearing pain, burning sensation\nin those organs wherever it spreads, along with fatigue and\ndebility\np v v drags k, causes pain, cold sensation, stiffness and heaviness.",
+    "dosha": "pitta",
+    "relation": "causes",
+    "symptoms": [
+      "weakness",
+      "coldness",
+      "pain",
+      "stiffness",
+      "heaviness",
+      "burning"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "interplay of doshas in diminution of one them:\ndiminished aggravated consequences\ndoshas doshas\nk v v carries p, producing unstable tearing pain, burning sensation\nin those organs wherever it spreads, along with fatigue and\ndebility\np v v drags k, causes pain, cold sensation, stiffness and heaviness.",
+    "dosha": "vata",
+    "relation": "causes",
+    "symptoms": [
+      "weakness",
+      "coldness",
+      "pain",
+      "stiffness",
+      "heaviness",
+      "burning"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "interplay of doshas in diminution of one them:\ndiminished aggravated consequences\ndoshas doshas\nk v v carries p, producing unstable tearing pain, burning sensation\nin those organs wherever it spreads, along with fatigue and\ndebility\np v v drags k, causes pain, cold sensation, stiffness and heaviness.",
+    "dosha": "kapha",
+    "relation": "causes",
+    "symptoms": [
+      "weakness",
+      "coldness",
+      "pain",
+      "stiffness",
+      "heaviness",
+      "burning"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "k p p obstructs v, producing burning sensation\np v p blocks k, producing drowsiness, heaviness and fever\np k k obstructs v, produces shivering , heaviness and fever\nv k k obstructs p, causing mildness of appetite, stiffness of head,\nsleep, drowsiness, delirium, heart disease, heaviness in body,\nyellowness of nails, etc., spitting of mucus and bile.",
+    "dosha": "pitta",
+    "relation": "causes",
+    "symptoms": [
+      "congestion",
+      "fever",
+      "excessive_sleep",
+      "cardiac_disorders",
+      "stiffness",
+      "heaviness",
+      "burning"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "k p p obstructs v, producing burning sensation\np v p blocks k, producing drowsiness, heaviness and fever\np k k obstructs v, produces shivering , heaviness and fever\nv k k obstructs p, causing mildness of appetite, stiffness of head,\nsleep, drowsiness, delirium, heart disease, heaviness in body,\nyellowness of nails, etc., spitting of mucus and bile.",
+    "dosha": "vata",
+    "relation": "causes",
+    "symptoms": [
+      "congestion",
+      "fever",
+      "excessive_sleep",
+      "cardiac_disorders",
+      "stiffness",
+      "heaviness",
+      "burning"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "k p p obstructs v, producing burning sensation\np v p blocks k, producing drowsiness, heaviness and fever\np k k obstructs v, produces shivering , heaviness and fever\nv k k obstructs p, causing mildness of appetite, stiffness of head,\nsleep, drowsiness, delirium, heart disease, heaviness in body,\nyellowness of nails, etc., spitting of mucus and bile.",
+    "dosha": "kapha",
+    "relation": "causes",
+    "symptoms": [
+      "congestion",
+      "fever",
+      "excessive_sleep",
+      "cardiac_disorders",
+      "stiffness",
+      "heaviness",
+      "burning"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "v k+p k moves alongwith p, producing anorexia, indigestion, malaise,\nheaviness, fatigue, nausea, salivation, paleness, distress,\nnarcosis, irregularity in purgation and digestion\np k+v causes unstable stiffness, cold and piercing pain, heaviness,\nmildness of digestion, non-inclination to food, trembling,\nwhiteness of nail, etc. and coarseness of body parts.",
+    "dosha": "pitta",
+    "relation": "causes",
+    "symptoms": [
+      "weakness",
+      "coldness",
+      "numbness",
+      "tremor",
+      "whiteness",
+      "poor_digestion",
+      "pain",
+      "stiffness",
+      "heaviness",
+      "nausea",
+      "dryness"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "v k+p k moves alongwith p, producing anorexia, indigestion, malaise,\nheaviness, fatigue, nausea, salivation, paleness, distress,\nnarcosis, irregularity in purgation and digestion\np k+v causes unstable stiffness, cold and piercing pain, heaviness,\nmildness of digestion, non-inclination to food, trembling,\nwhiteness of nail, etc. and coarseness of body parts.",
+    "dosha": "vata",
+    "relation": "causes",
+    "symptoms": [
+      "weakness",
+      "coldness",
+      "numbness",
+      "tremor",
+      "whiteness",
+      "poor_digestion",
+      "pain",
+      "stiffness",
+      "heaviness",
+      "nausea",
+      "dryness"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "v k+p k moves alongwith p, producing anorexia, indigestion, malaise,\nheaviness, fatigue, nausea, salivation, paleness, distress,\nnarcosis, irregularity in purgation and digestion\np k+v causes unstable stiffness, cold and piercing pain, heaviness,\nmildness of digestion, non-inclination to food, trembling,\nwhiteness of nail, etc. and coarseness of body parts.",
+    "dosha": "kapha",
+    "relation": "causes",
+    "symptoms": [
+      "weakness",
+      "coldness",
+      "numbness",
+      "tremor",
+      "whiteness",
+      "poor_digestion",
+      "pain",
+      "stiffness",
+      "heaviness",
+      "nausea",
+      "dryness"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "k v+p produces giddiness, cramps, piercing pain, burning sensation,\ncracking, trembling, bodyache, wasting, distress, fuming.",
+    "dosha": "pitta",
+    "relation": "causes",
+    "symptoms": [
+      "emaciation",
+      "tremor",
+      "pain",
+      "burning",
+      "fainting"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "k v+p produces giddiness, cramps, piercing pain, burning sensation,\ncracking, trembling, bodyache, wasting, distress, fuming.",
+    "dosha": "vata",
+    "relation": "causes",
+    "symptoms": [
+      "emaciation",
+      "tremor",
+      "pain",
+      "burning",
+      "fainting"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "k v+p produces giddiness, cramps, piercing pain, burning sensation,\ncracking, trembling, bodyache, wasting, distress, fuming.",
+    "dosha": "kapha",
+    "relation": "causes",
+    "symptoms": [
+      "emaciation",
+      "tremor",
+      "pain",
+      "burning",
+      "fainting"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "v+p k k, blocking up channels, produces loss of movement, fainting\nand difficulty in speech.",
+    "dosha": "pitta",
+    "relation": "causes",
+    "symptoms": [
+      "fainting"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "v+p k k, blocking up channels, produces loss of movement, fainting\nand difficulty in speech.",
+    "dosha": "vata",
+    "relation": "causes",
+    "symptoms": [
+      "fainting"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "v+p k k, blocking up channels, produces loss of movement, fainting\nand difficulty in speech.",
+    "dosha": "kapha",
+    "relation": "causes",
+    "symptoms": [
+      "fainting"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "v+k p p dislocates the ojas and produces malaise, weakness in sense\norgans, thirst, fainting and loss of function.",
+    "dosha": "pitta",
+    "relation": "causes",
+    "symptoms": [
+      "weakness",
+      "fainting",
+      "thirst"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "v+k p p dislocates the ojas and produces malaise, weakness in sense\norgans, thirst, fainting and loss of function.",
+    "dosha": "vata",
+    "relation": "causes",
+    "symptoms": [
+      "weakness",
+      "fainting",
+      "thirst"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "v+k p p dislocates the ojas and produces malaise, weakness in sense\norgans, thirst, fainting and loss of function.",
+    "dosha": "kapha",
+    "relation": "causes",
+    "symptoms": [
+      "weakness",
+      "fainting",
+      "thirst"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "p+k v v produces severe pain in the vital organs, loss of sensation, and\ntrembling\n-this whole chart \nsigns of vata sub-types covered by kapha and pitta\ncovering blocked signs\ndosha dosha\npitta prana fainting, burning sensation, giddiness, pain, burning in stomach, liking\nfor cold, vomiting of half-burnt food.",
+    "dosha": "pitta",
+    "relation": "causes",
+    "symptoms": [
+      "coldness",
+      "tremor",
+      "pain",
+      "nausea",
+      "burning",
+      "fainting"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "p+k v v produces severe pain in the vital organs, loss of sensation, and\ntrembling\n-this whole chart \nsigns of vata sub-types covered by kapha and pitta\ncovering blocked signs\ndosha dosha\npitta prana fainting, burning sensation, giddiness, pain, burning in stomach, liking\nfor cold, vomiting of half-burnt food.",
+    "dosha": "vata",
+    "relation": "causes",
+    "symptoms": [
+      "coldness",
+      "tremor",
+      "pain",
+      "nausea",
+      "burning",
+      "fainting"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "p+k v v produces severe pain in the vital organs, loss of sensation, and\ntrembling\n-this whole chart \nsigns of vata sub-types covered by kapha and pitta\ncovering blocked signs\ndosha dosha\npitta prana fainting, burning sensation, giddiness, pain, burning in stomach, liking\nfor cold, vomiting of half-burnt food.",
+    "dosha": "kapha",
+    "relation": "causes",
+    "symptoms": [
+      "coldness",
+      "tremor",
+      "pain",
+      "nausea",
+      "burning",
+      "fainting"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "kapha prana spitting, sneezing, belching, respiratory disorders, anorexia, vomiting.",
+    "dosha": "kapha",
+    "relation": "associated_with",
+    "symptoms": [
+      "respiratory",
+      "nausea"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "pitta udana fainting , etc. (“as said above”-[prana",
+    "dosha": "pitta",
+    "relation": "associated_with",
+    "symptoms": [
+      "fainting"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "+p symptoms]), burning\nsensation in navel and chest, exhaustion, deterioration of ojas and\nmalaise\nkapha udana abnormal complexion, obstruction in speech ad voice, debility,\nheaviness in body, anorexia\npitta samana excessive sweating, thirst, burning sensation, fainting, restlessness,\naffliction caused by heat.",
+    "dosha": "pitta",
+    "relation": "causes",
+    "symptoms": [
+      "sweating",
+      "weakness",
+      "burning",
+      "heaviness",
+      "thirst",
+      "anxiety",
+      "nausea",
+      "fainting"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "+p symptoms]), burning\nsensation in navel and chest, exhaustion, deterioration of ojas and\nmalaise\nkapha udana abnormal complexion, obstruction in speech ad voice, debility,\nheaviness in body, anorexia\npitta samana excessive sweating, thirst, burning sensation, fainting, restlessness,\naffliction caused by heat.",
+    "dosha": "kapha",
+    "relation": "causes",
+    "symptoms": [
+      "sweating",
+      "weakness",
+      "burning",
+      "heaviness",
+      "thirst",
+      "anxiety",
+      "nausea",
+      "fainting"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "kapha samana absence of sweating, poor digestion, horripilation, excessive coldness\nof body parts.",
+    "dosha": "kapha",
+    "relation": "associated_with",
+    "symptoms": [
+      "poor_digestion",
+      "horripilation",
+      "sweating",
+      "coldness"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "pitta vyana burning sensation all over the body, exhaustion, restricted movements\nof body, pyrexia and pain.",
+    "dosha": "pitta",
+    "relation": "associated_with",
+    "symptoms": [
+      "pain",
+      "weakness",
+      "burning",
+      "fever"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "kapha vyana heaviness in body, pain in all joints and bones, pronounced restriction\nof movements\npitta apana deep yellow color of urine and stool, heat in anus and penis, excessive\nmenstrual discharge.",
+    "dosha": "pitta",
+    "relation": "associated_with",
+    "symptoms": [
+      "pain",
+      "heaviness",
+      "burning"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "kapha vyana heaviness in body, pain in all joints and bones, pronounced restriction\nof movements\npitta apana deep yellow color of urine and stool, heat in anus and penis, excessive\nmenstrual discharge.",
+    "dosha": "kapha",
+    "relation": "associated_with",
+    "symptoms": [
+      "pain",
+      "heaviness",
+      "burning"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "kapha apana stool is passed as broken, associated with ama and kapha (mucus), and\nheavy and there is also appearance of kaphaja meha.",
+    "dosha": "kapha",
+    "relation": "associated_with",
+    "symptoms": [
+      "congestion",
+      "heaviness"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "voice is not clear, throat is\nfull of k and head is cold and heavy.",
+    "dosha": "kapha",
+    "relation": "associated_with",
+    "symptoms": [
+      "coldness",
+      "heaviness"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "treatment should be unctuous if v\nfollows p, cold in raktapitta, and\nroughening in k-p.\ncontra-indications for\nsmoking: after purgation, enema and\nbleeding, when afflicted with\npoison, anxiety, pregnant, in cases of\nfatigue, narcosis, ama, pitta,\nthe “point of saturation”, in turn, depends on the strength of agni.",
+    "dosha": "pitta",
+    "relation": "associated_with",
+    "symptoms": [
+      "weakness",
+      "coldness",
+      "numbness",
+      "anxiety",
+      "bleeding",
+      "dryness"
+    ],
+    "category": "symptom",
+    "is_treatment_context": true
+  },
+  {
+    "sentence": "treatment should be unctuous if v\nfollows p, cold in raktapitta, and\nroughening in k-p.\ncontra-indications for\nsmoking: after purgation, enema and\nbleeding, when afflicted with\npoison, anxiety, pregnant, in cases of\nfatigue, narcosis, ama, pitta,\nthe “point of saturation”, in turn, depends on the strength of agni.",
+    "dosha": "vata",
+    "relation": "associated_with",
+    "symptoms": [
+      "weakness",
+      "coldness",
+      "numbness",
+      "anxiety",
+      "bleeding",
+      "dryness"
+    ],
+    "category": "symptom",
+    "is_treatment_context": true
+  },
+  {
+    "sentence": "treatment should be unctuous if v\nfollows p, cold in raktapitta, and\nroughening in k-p.\ncontra-indications for\nsmoking: after purgation, enema and\nbleeding, when afflicted with\npoison, anxiety, pregnant, in cases of\nfatigue, narcosis, ama, pitta,\nthe “point of saturation”, in turn, depends on the strength of agni.",
+    "dosha": "kapha",
+    "relation": "associated_with",
+    "symptoms": [
+      "weakness",
+      "coldness",
+      "numbness",
+      "anxiety",
+      "bleeding",
+      "dryness"
+    ],
+    "category": "symptom",
+    "is_treatment_context": true
+  },
+  {
+    "sentence": "v produces colic pain, hardness in belly, body-ache, dryness of\nmouth, fainting, giddiness, irregularity of digestion, stiffness in side, back and waist,\nconstriction and spasm in blood vessels.",
+    "dosha": "vata",
+    "relation": "causes",
+    "symptoms": [
+      "pain",
+      "stiffness",
+      "colic",
+      "dryness",
+      "fainting"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "p produces fever, diarrhea, internal heat, thirst,\nnarcosis, giddiness and delirium.",
+    "dosha": "pitta",
+    "relation": "causes",
+    "symptoms": [
+      "numbness",
+      "fever",
+      "diarrhea",
+      "burning",
+      "thirst",
+      "fainting"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "k produces vomiting, anorexia, indigestion, fever with\ncold, lassitude and heaviness in body.",
+    "dosha": "kapha",
+    "relation": "causes",
+    "symptoms": [
+      "coldness",
+      "fever",
+      "poor_digestion",
+      "nausea",
+      "heaviness"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "[rakta sali] is the best sali; it alleviates\nred sali thirst and all the three\ndosas\nmahasali the 2nd best\nkalama the 3rd best\n“rajamasa” is laxative, relishing,\nalleviates k, semen and\namlapitta (acid gastritis), is\nsweet, v-aggravating,\nrough, astringent, non-\nslimy and heavy.",
+    "dosha": "pitta",
+    "relation": "alleviates",
+    "symptoms": [
+      "acidity",
+      "dryness",
+      "heaviness",
+      "thirst"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "[rakta sali] is the best sali; it alleviates\nred sali thirst and all the three\ndosas\nmahasali the 2nd best\nkalama the 3rd best\n“rajamasa” is laxative, relishing,\nalleviates k, semen and\namlapitta (acid gastritis), is\nsweet, v-aggravating,\nrough, astringent, non-\nslimy and heavy.",
+    "dosha": "vata",
+    "relation": "alleviates",
+    "symptoms": [
+      "acidity",
+      "dryness",
+      "heaviness",
+      "thirst"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "[rakta sali] is the best sali; it alleviates\nred sali thirst and all the three\ndosas\nmahasali the 2nd best\nkalama the 3rd best\n“rajamasa” is laxative, relishing,\nalleviates k, semen and\namlapitta (acid gastritis), is\nsweet, v-aggravating,\nrough, astringent, non-\nslimy and heavy.",
+    "dosha": "kapha",
+    "relation": "alleviates",
+    "symptoms": [
+      "acidity",
+      "dryness",
+      "heaviness",
+      "thirst"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "kulattha hot, astringent, amlapaka,\n(horse gram; alleviates k, semen, and v,\nlooks like a is constipating and\nsmall beneficial for cough,\nchickpea) hiccup, dyspnoea and piles.",
+    "dosha": "kapha",
+    "relation": "alleviates",
+    "symptoms": [
+      "piles",
+      "respiratory"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "kulattha hot, astringent, amlapaka,\n(horse gram; alleviates k, semen, and v,\nlooks like a is constipating and\nsmall beneficial for cough,\nchickpea) hiccup, dyspnoea and piles.",
+    "dosha": "vata",
+    "relation": "alleviates",
+    "symptoms": [
+      "piles",
+      "respiratory"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "canaka are all light, cold, sweet, among them,\n(gram), slightly astringent, masura is\nmasura roughening, beneficial for constipating and\n(lentils), p and k and useful as kalaya is\nkhandika and pulses and pastes.",
+    "dosha": "pitta",
+    "relation": "associated_with",
+    "symptoms": [
+      "dryness",
+      "coldness"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "canaka are all light, cold, sweet, among them,\n(gram), slightly astringent, masura is\nmasura roughening, beneficial for constipating and\n(lentils), p and k and useful as kalaya is\nkhandika and pulses and pastes.",
+    "dosha": "kapha",
+    "relation": "associated_with",
+    "symptoms": [
+      "dryness",
+      "coldness"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "salmali\nthe tender astringent, checking, cold\nyoung leaves of and beneficial in p-type\nvata, undumbar, diarrhea\naswattha, plaksa,\nlotus, etc.\nvatsadani alleviates v\ngandira and alleviate k\ncitraka\nsreyasi, alleviate v\nbilwaparni and\nbilwa (leaves)\nvarious are cold, causing rhinitis,\nmushrooms sweet, and heavy\nexcept\nsarpacchatraka (a\ntype of\nmushrooom)",
+    "dosha": "pitta",
+    "relation": "alleviates",
+    "symptoms": [
+      "coldness",
+      "diarrhea",
+      "heaviness"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "salmali\nthe tender astringent, checking, cold\nyoung leaves of and beneficial in p-type\nvata, undumbar, diarrhea\naswattha, plaksa,\nlotus, etc.\nvatsadani alleviates v\ngandira and alleviate k\ncitraka\nsreyasi, alleviate v\nbilwaparni and\nbilwa (leaves)\nvarious are cold, causing rhinitis,\nmushrooms sweet, and heavy\nexcept\nsarpacchatraka (a\ntype of\nmushrooom)",
+    "dosha": "vata",
+    "relation": "alleviates",
+    "symptoms": [
+      "coldness",
+      "diarrhea",
+      "heaviness"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "salmali\nthe tender astringent, checking, cold\nyoung leaves of and beneficial in p-type\nvata, undumbar, diarrhea\naswattha, plaksa,\nlotus, etc.\nvatsadani alleviates v\ngandira and alleviate k\ncitraka\nsreyasi, alleviate v\nbilwaparni and\nbilwa (leaves)\nvarious are cold, causing rhinitis,\nmushrooms sweet, and heavy\nexcept\nsarpacchatraka (a\ntype of\nmushrooom)",
+    "dosha": "kapha",
+    "relation": "alleviates",
+    "symptoms": [
+      "coldness",
+      "diarrhea",
+      "heaviness"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "fruits:\ngrapes alleviates thirst, burning\nsensation, fever, dyspnoea,\ninternal haemorrhage,\nwound, wasting, vata-pitta,\nudavarta, hoarseness of\nvoice, alcoholism,\nbitterness in mouth,\ndryness of mouth and\ncough because of being\nbulk-promoting,\naphrodisiac, sweet,\nunctuous and cold. kharjura",
+    "dosha": "pitta",
+    "relation": "causes",
+    "symptoms": [
+      "emaciation",
+      "coldness",
+      "fever",
+      "hoarseness",
+      "burning",
+      "respiratory",
+      "thirst",
+      "dryness"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "fruits:\ngrapes alleviates thirst, burning\nsensation, fever, dyspnoea,\ninternal haemorrhage,\nwound, wasting, vata-pitta,\nudavarta, hoarseness of\nvoice, alcoholism,\nbitterness in mouth,\ndryness of mouth and\ncough because of being\nbulk-promoting,\naphrodisiac, sweet,\nunctuous and cold. kharjura",
+    "dosha": "vata",
+    "relation": "causes",
+    "symptoms": [
+      "emaciation",
+      "coldness",
+      "fever",
+      "hoarseness",
+      "burning",
+      "respiratory",
+      "thirst",
+      "dryness"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "the ripe fruits of are bulk-promoting,\ntala and unctuous, cold, tonic, and\nnarikela sweet\n(coconut)\nbhavya is sweet, sour, astringent,\ndistending, heavy, cold,\naggravating p and k,\nconstipating and mouth-\ncleaning\nsour (fruits of) aggravate p and k.\nparusaka,\ngrapes, jujube,\naruka, small\njujube and\nnikuca\nparavata",
+    "dosha": "pitta",
+    "relation": "aggravates",
+    "symptoms": [
+      "coldness",
+      "heaviness"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "the ripe fruits of are bulk-promoting,\ntala and unctuous, cold, tonic, and\nnarikela sweet\n(coconut)\nbhavya is sweet, sour, astringent,\ndistending, heavy, cold,\naggravating p and k,\nconstipating and mouth-\ncleaning\nsour (fruits of) aggravate p and k.\nparusaka,\ngrapes, jujube,\naruka, small\njujube and\nnikuca\nparavata",
+    "dosha": "vata",
+    "relation": "aggravates",
+    "symptoms": [
+      "coldness",
+      "heaviness"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "the ripe fruits of are bulk-promoting,\ntala and unctuous, cold, tonic, and\nnarikela sweet\n(coconut)\nbhavya is sweet, sour, astringent,\ndistending, heavy, cold,\naggravating p and k,\nconstipating and mouth-\ncleaning\nsour (fruits of) aggravate p and k.\nparusaka,\ngrapes, jujube,\naruka, small\njujube and\nnikuca\nparavata",
+    "dosha": "kapha",
+    "relation": "aggravates",
+    "symptoms": [
+      "coldness",
+      "heaviness"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "bilwa, when ripe is digested with difficulty,\ncauses dosas and flatus\nwith foul smell.\nkarcura, devoid is relishing, appetizer,\nof skin cordial, aromatic,\nalleviates k and v and is\nuseful in dyspnea, hiccup\nand piles.",
+    "dosha": "kapha",
+    "relation": "causes",
+    "symptoms": [
+      "piles",
+      "respiratory",
+      "bloating"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "bilwa, when ripe is digested with difficulty,\ncauses dosas and flatus\nwith foul smell.\nkarcura, devoid is relishing, appetizer,\nof skin cordial, aromatic,\nalleviates k and v and is\nuseful in dyspnea, hiccup\nand piles.",
+    "dosha": "vata",
+    "relation": "causes",
+    "symptoms": [
+      "piles",
+      "respiratory",
+      "bloating"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "nagarnga sweet, sourish, cordial,\n(orange) relishing, digested with\ndifficulty, alleviates v and\nis heavy\nvatama, are heavy, hot, unctuous,\nabhisuka, sweet, tonic, v-alleviating,\naksota, bulk-promoting,\nmukulaka, aphrodisiac and aggravate\nnikocaka k and p\nalongwith\nurumana",
+    "dosha": "pitta",
+    "relation": "aggravates",
+    "symptoms": [
+      "heaviness"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "nagarnga sweet, sourish, cordial,\n(orange) relishing, digested with\ndifficulty, alleviates v and\nis heavy\nvatama, are heavy, hot, unctuous,\nabhisuka, sweet, tonic, v-alleviating,\naksota, bulk-promoting,\nmukulaka, aphrodisiac and aggravate\nnikocaka k and p\nalongwith\nurumana",
+    "dosha": "vata",
+    "relation": "aggravates",
+    "symptoms": [
+      "heaviness"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "nagarnga sweet, sourish, cordial,\n(orange) relishing, digested with\ndifficulty, alleviates v and\nis heavy\nvatama, are heavy, hot, unctuous,\nabhisuka, sweet, tonic, v-alleviating,\naksota, bulk-promoting,\nmukulaka, aphrodisiac and aggravate\nnikocaka k and p\nalongwith\nurumana",
+    "dosha": "kapha",
+    "relation": "aggravates",
+    "symptoms": [
+      "heaviness"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "madira is useful in hiccup,\ndyspnea, coryza, cough,\nobstruction in feces,\nvomiting, hardness of\nbowels, constipation and\nalleviates v.\njagala is beneficial in colic,\ndysentery, wind formation,\nk-v and piles.",
+    "dosha": "kapha",
+    "relation": "alleviates",
+    "symptoms": [
+      "pain",
+      "diarrhea",
+      "nausea",
+      "constipation",
+      "piles",
+      "respiratory",
+      "colic"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "madira is useful in hiccup,\ndyspnea, coryza, cough,\nobstruction in feces,\nvomiting, hardness of\nbowels, constipation and\nalleviates v.\njagala is beneficial in colic,\ndysentery, wind formation,\nk-v and piles.",
+    "dosha": "vata",
+    "relation": "alleviates",
+    "symptoms": [
+      "pain",
+      "diarrhea",
+      "nausea",
+      "constipation",
+      "piles",
+      "respiratory",
+      "colic"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "arista alleviates phthisis, piles,\ngrahanidosa, anaemia,\nanorexia, fever, kaphaja\ndisorders, and is relishing\nand appetizer\nsyrups of heavy and distending\nparusaka, honey\nand sugarcane\nproducts\nproperties and actions of\nthese syrups should be\ndefined by knowing the\ncombination of pungent\nand sour substances and\nthe ingredients, with their\nquantity separately.",
+    "dosha": "kapha",
+    "relation": "alleviates",
+    "symptoms": [
+      "piles",
+      "nausea",
+      "heaviness",
+      "fever"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "[yes, c. oil has aggravating, relieves\nbeen included in vatarakta, gulma, heart\n‘adjuvents of disease, and chronic fever\nfoods’. ]",
+    "dosha": "vata",
+    "relation": "aggravates",
+    "symptoms": [
+      "fever"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "mustard oil pungent, hot, affects rakta\nand p, diminishes k,\nsemen and v; alleviates\nitching and urticarial\npatches\npriyala oil sweet, heavy, aggravates k\nbut because of excessive\nhotness is not\nrecommended in\ncombination of v and p.\nlinseed oil sweet-sour, katu-vipak,",
+    "dosha": "pitta",
+    "relation": "causes",
+    "symptoms": [
+      "heaviness",
+      "skin_disorders",
+      "burning"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "mustard oil pungent, hot, affects rakta\nand p, diminishes k,\nsemen and v; alleviates\nitching and urticarial\npatches\npriyala oil sweet, heavy, aggravates k\nbut because of excessive\nhotness is not\nrecommended in\ncombination of v and p.\nlinseed oil sweet-sour, katu-vipak,",
+    "dosha": "vata",
+    "relation": "causes",
+    "symptoms": [
+      "heaviness",
+      "skin_disorders",
+      "burning"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "mustard oil pungent, hot, affects rakta\nand p, diminishes k,\nsemen and v; alleviates\nitching and urticarial\npatches\npriyala oil sweet, heavy, aggravates k\nbut because of excessive\nhotness is not\nrecommended in\ncombination of v and p.\nlinseed oil sweet-sour, katu-vipak,",
+    "dosha": "kapha",
+    "relation": "causes",
+    "symptoms": [
+      "heaviness",
+      "skin_disorders",
+      "burning"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "useful in v\nflax oil] but vitiates rakta and p.\nkusumbha oil hot, katuvipaka, heavy\noil of other the properties of these\nfruits and seeds other oils should be known -all the above\nby the nature of those s\nfruits.",
+    "dosha": "pitta",
+    "relation": "aggravates",
+    "symptoms": [
+      "heaviness"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "useful in v\nflax oil] but vitiates rakta and p.\nkusumbha oil hot, katuvipaka, heavy\noil of other the properties of these\nfruits and seeds other oils should be known -all the above\nby the nature of those s\nfruits.",
+    "dosha": "vata",
+    "relation": "aggravates",
+    "symptoms": [
+      "heaviness"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "patient strength\ntreatment of instant vitiation of v, p or k\ntreatment of indigestion [doshas blocked in g.i. tract]\ntreatment of dhatus- chart\ntreatment of covering of doshas, dhatus, malas- chart\nthe 3 types of desaturation\ntreatment and prevention in epidemics\nthe 152 best substances\ntreatment of blocked sub-vatas and doshas (as well as signs and symptoms)\n(p.481,ci)",
+    "dosha": "pitta",
+    "relation": "aggravates",
+    "symptoms": [
+      "poor_digestion"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "patient strength\ntreatment of instant vitiation of v, p or k\ntreatment of indigestion [doshas blocked in g.i. tract]\ntreatment of dhatus- chart\ntreatment of covering of doshas, dhatus, malas- chart\nthe 3 types of desaturation\ntreatment and prevention in epidemics\nthe 152 best substances\ntreatment of blocked sub-vatas and doshas (as well as signs and symptoms)\n(p.481,ci)",
+    "dosha": "vata",
+    "relation": "aggravates",
+    "symptoms": [
+      "poor_digestion"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "patient strength\ntreatment of instant vitiation of v, p or k\ntreatment of indigestion [doshas blocked in g.i. tract]\ntreatment of dhatus- chart\ntreatment of covering of doshas, dhatus, malas- chart\nthe 3 types of desaturation\ntreatment and prevention in epidemics\nthe 152 best substances\ntreatment of blocked sub-vatas and doshas (as well as signs and symptoms)\n(p.481,ci)",
+    "dosha": "kapha",
+    "relation": "aggravates",
+    "symptoms": [
+      "poor_digestion"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "for balancing of pitta: intake of ghee, unction with ghee, elimination of dosas\ndownwards (purgation), use of sweet, bitter, astringent and cold drugs and diet, use of\nsoft, sweet, handsome, cold and pleasing perfumes, putting on chest the garlands of\npearls and jewels dipped in “too much cold water”",
+    "dosha": "pitta",
+    "relation": "associated_with",
+    "symptoms": [
+      "coldness"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "for balancing kapha: sharp and hot evacuatives, food mostly rough and added\nwith pungent, bitter and astringent things, running jumping, leaping, cyclic movements,\nvigils, fighting, sexual intercourse, physical exercise, pressing, bath, anointing, frequent\nuse of sharp and old wines, smoking, fasting, warm clothes, abstinence from comforts\nleading to happiness itself.",
+    "dosha": "kapha",
+    "relation": "leads_to",
+    "symptoms": [
+      "dryness",
+      "insomnia"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "[barley]: fecal bulking\njambu fruit: v aggravators\nbread cooked in ghee: k+p aggravators\nhorsegram: ‘amla pitta’ (acid gastritis) producing\nblack gram: k+p aggravating\nmadanaphala: emesis, enemas (for both unctuous and un-unctuous enemas)\ntrivrit: simple purgatives\naragvadha: laxatives\nlatex of snuhi: drastic purgatives\napamarga: head evacuatives",
+    "dosha": "pitta",
+    "relation": "causes",
+    "symptoms": [
+      "acidity"
+    ],
+    "category": "symptom",
+    "is_treatment_context": true
+  },
+  {
+    "sentence": "[barley]: fecal bulking\njambu fruit: v aggravators\nbread cooked in ghee: k+p aggravators\nhorsegram: ‘amla pitta’ (acid gastritis) producing\nblack gram: k+p aggravating\nmadanaphala: emesis, enemas (for both unctuous and un-unctuous enemas)\ntrivrit: simple purgatives\naragvadha: laxatives\nlatex of snuhi: drastic purgatives\napamarga: head evacuatives",
+    "dosha": "vata",
+    "relation": "causes",
+    "symptoms": [
+      "acidity"
+    ],
+    "category": "symptom",
+    "is_treatment_context": true
+  },
+  {
+    "sentence": "[barley]: fecal bulking\njambu fruit: v aggravators\nbread cooked in ghee: k+p aggravators\nhorsegram: ‘amla pitta’ (acid gastritis) producing\nblack gram: k+p aggravating\nmadanaphala: emesis, enemas (for both unctuous and un-unctuous enemas)\ntrivrit: simple purgatives\naragvadha: laxatives\nlatex of snuhi: drastic purgatives\napamarga: head evacuatives",
+    "dosha": "kapha",
+    "relation": "causes",
+    "symptoms": [
+      "acidity"
+    ],
+    "category": "symptom",
+    "is_treatment_context": true
+  },
+  {
+    "sentence": "haemostatics, pacifiers of internal haemorrhage\nprsniparni: astringents, v alleviators, appetizers, aphrodesiacs\nbala: astringents, tonics, v alleviators\ngoksura: alleviating dysuria and v\nsaturating drinks beneficial for sufferers of fever, cough, emaciation,\ndysuria, thirst and upward vayu:\nis aphrodisiac and mantha (churned drink) with equal quantity of sugar, long\nrecommended for them.",
+    "dosha": "vata",
+    "relation": "alleviates",
+    "symptoms": [
+      "emaciation",
+      "respiratory",
+      "thirst",
+      "fever"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "symptoms of excessive fomentation:\nvitiation of p, fainting, malaise, thirst, burning sensation, weakness of voice and\norgans.",
+    "dosha": "pitta",
+    "relation": "aggravates",
+    "symptoms": [
+      "fainting",
+      "weakness",
+      "burning",
+      "thirst"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "nothing is superior to oleation\nparticularly in one suffering from v. oil destroying roughness, lightness and coldness of\nv due to unctuousness, heaviness and hotness respectively provides quickly clarity of\nmind, energy, strength, complexion and corpulence quickly.",
+    "dosha": "vata",
+    "relation": "associated_with",
+    "symptoms": [
+      "heaviness",
+      "coldness",
+      "dryness",
+      "burning"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "reasons enema comes out instantly:\nif it is dome during the urge for defecation, flatus, and urine; v is\naggravated too much, and region is weak, material of enema is very hot and irritant and\nthe bowels are soft.",
+    "dosha": "vata",
+    "relation": "aggravates",
+    "symptoms": [
+      "bloating"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": ":\nv obstructed by medas and k produces pain, numbness in body parts and\nswelling.",
+    "dosha": "kapha",
+    "relation": "causes",
+    "symptoms": [
+      "pain",
+      "inflammation",
+      "numbness",
+      "edema"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": ":\nv obstructed by medas and k produces pain, numbness in body parts and\nswelling.",
+    "dosha": "vata",
+    "relation": "causes",
+    "symptoms": [
+      "pain",
+      "inflammation",
+      "numbness",
+      "edema"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "in constant vomiting, dyspnoea, cough and v directed upwards may lead the enema\nhiccup. upwards.",
+    "dosha": "vata",
+    "relation": "leads_to",
+    "symptoms": [
+      "respiratory",
+      "nausea"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "moreover, cold\ncondition of p and sweet sprinklings and ointments in anal\nand rakta: region are applied along with the other\nmeasures beneficial internal hemorrhage\nand bloody diarrhea.",
+    "dosha": "pitta",
+    "relation": "associated_with",
+    "symptoms": [
+      "bleeding",
+      "diarrhea",
+      "coldness"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "this lukewarm milk added\nwith ghee, oil, fat, marrow, salt and phanita should be used properly for enema by expert\nin the disorders of v. in p disorders, the same should be given as cold and combined\nwith honey and ghee.",
+    "dosha": "pitta",
+    "relation": "associated_with",
+    "symptoms": [
+      "coldness"
+    ],
+    "category": "symptom",
+    "is_treatment_context": true
+  },
+  {
+    "sentence": "this lukewarm milk added\nwith ghee, oil, fat, marrow, salt and phanita should be used properly for enema by expert\nin the disorders of v. in p disorders, the same should be given as cold and combined\nwith honey and ghee.",
+    "dosha": "vata",
+    "relation": "associated_with",
+    "symptoms": [
+      "coldness"
+    ],
+    "category": "symptom",
+    "is_treatment_context": true
+  },
+  {
+    "sentence": "in p disorders, the same should be used while cold\nand added with honey and ghee.",
+    "dosha": "pitta",
+    "relation": "associated_with",
+    "symptoms": [
+      "coldness"
+    ],
+    "category": "symptom",
+    "is_treatment_context": true
+  },
+  {
+    "sentence": "voice is not clear, throat is full of k and head is cold\nand heavy.\ncomplications of excessive smoking: palate, head and throat dry up with heat\nsensation, the person gets thirsty and fainted, bleeding is increased, excessive giddiness\nand fainting and dysfunction of sense organs.",
+    "dosha": "kapha",
+    "relation": "aggravates",
+    "symptoms": [
+      "coldness",
+      "heaviness",
+      "burning",
+      "thirst",
+      "bleeding",
+      "dryness",
+      "fainting"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "touch, the tactile organ, roughness, impulsion, shaping of dhatus and physical\nactivities are derived from vayu.",
+    "dosha": "vata",
+    "relation": "associated_with",
+    "symptoms": [
+      "dryness"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "[[a type of indigestion]], vata, gulma,\nsula [[general pain]] and udara [abdominal disorders].",
+    "dosha": "vata",
+    "relation": "associated_with",
+    "symptoms": [
+      "pain",
+      "poor_digestion"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "but if used constantly, they lead to accumulation of the doshas, as follows:\nkapha, due to heaviness and moistening\npitta, due to hotness\nvata, due to little un-unctuousness and hotness\nmix the above toghether.\nheat.",
+    "dosha": "pitta",
+    "relation": "leads_to",
+    "symptoms": [
+      "heaviness",
+      "burning"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "but if used constantly, they lead to accumulation of the doshas, as follows:\nkapha, due to heaviness and moistening\npitta, due to hotness\nvata, due to little un-unctuousness and hotness\nmix the above toghether.\nheat.",
+    "dosha": "vata",
+    "relation": "leads_to",
+    "symptoms": [
+      "heaviness",
+      "burning"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "but if used constantly, they lead to accumulation of the doshas, as follows:\nkapha, due to heaviness and moistening\npitta, due to hotness\nvata, due to little un-unctuousness and hotness\nmix the above toghether.\nheat.",
+    "dosha": "kapha",
+    "relation": "leads_to",
+    "symptoms": [
+      "heaviness",
+      "burning"
+    ],
+    "category": "symptom",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "for\ninstance, p having the nature of heat, is responsible for digestion in living beings but\nwhen vitiated it causes many disorders.",
+    "dosha": "pitta",
+    "relation": "causes",
+    "symptoms": [
+      "burning"
+    ],
+    "category": "property",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "oil is also a prime remedy for v. -\nunderstanding the powerful nature of v:\nphysicians must realize that v can often be very strong, rough and quick-acting.",
+    "dosha": "vata",
+    "relation": "associated_with",
+    "symptoms": [
+      "dryness"
+    ],
+    "category": "property",
+    "is_treatment_context": true
+  },
+  {
+    "sentence": "-\nmadhura vipaka: helps elimination of feces and urine and n creases kapha and\nsemen\n-\namla vipaka: aggravates pitata, helps elimination o feces and urine and damages\nsemen\n-\namong the vipakas, madhura vipaka is heavy and the other two (pungent and\nsour) are light.",
+    "dosha": "kapha",
+    "relation": "aggravates",
+    "symptoms": [
+      "heaviness"
+    ],
+    "category": "property",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "simbi is rough, astringent,\naggravates v in bowels, is\nnon-aphrodisiac, non-\nbeneficial for eyes and\ndigests with wind.",
+    "dosha": "vata",
+    "relation": "aggravates",
+    "symptoms": [
+      "dryness"
+    ],
+    "category": "property",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "know abnormal tastes of his body by retreating lice, sweetness of his\nbody by approaching flies; the doubt about internal hemorrhage as to whether it is\npure blood or blood effected with pitta (bile?)",
+    "dosha": "pitta",
+    "relation": "associated_with",
+    "symptoms": [
+      "pain",
+      "bleeding"
+    ],
+    "category": "disease",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "exhausted by evacuative measures, load- there may be risk of aggravation of v,\ncarrying or wayfaring; indulged in fasting, hemorrhage and wound due to roughess.",
+    "dosha": "vata",
+    "relation": "aggravates",
+    "symptoms": [
+      "bleeding",
+      "dryness"
+    ],
+    "category": "disease",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "in the person suffering from “urdhwavata” there may be excessive movement of v.\n(upward v), or having undergone treatment\nwith non-unctuous and unctuous enema\nsuffering from heart disease there is risk of heart failure.",
+    "dosha": "vata",
+    "relation": "associated_with",
+    "symptoms": [
+      "cardiac_disorders"
+    ],
+    "category": "disease",
+    "is_treatment_context": true
+  },
+  {
+    "sentence": "in case of the feeling of wetness and retention of flatus even in absence of eructations,\nthe patient should be vomited till lightness and diluteness of k appear because beyond\nthat it produces untoward effects.",
+    "dosha": "kapha",
+    "relation": "causes",
+    "symptoms": [
+      "bloating"
+    ],
+    "category": "disease",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "when p following body heat reaches the temporals and causes disorder, the\ndisease is named as samkhaka which kills the patient within 3 days.",
+    "dosha": "pitta",
+    "relation": "causes",
+    "symptoms": [
+      "burning"
+    ],
+    "category": "disease",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "-this chart \ncause of doshas moving obliquely (from the g.i. tract into the vitals and\ndhatus):\n1) exercise,\n2) intensive heat,\n3) non-observance of wholesome food and routine, and\n4) speediness of vata.",
+    "dosha": "vata",
+    "relation": "causes",
+    "symptoms": [
+      "burning"
+    ],
+    "category": "disease",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "fresh (new) is mostly heavy and\nwine aggravates dosas\nold wine cleanses channels, is \nappetizer, light and\nrelishing\nsura beneficial for those who\nare emaciated, suffering\nfrom obstruction in urine,\ngrahani and piles,\nalleviates v an is useful in\ndeficiency of lactation and\nanemia.",
+    "dosha": "vata",
+    "relation": "aggravates",
+    "symptoms": [
+      "piles",
+      "heaviness"
+    ],
+    "category": "disease",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "method of treatment of weak patients:\ntreat the weak patients with drugs which are:\nun-harmful,\nmild,\ndelicate,\nheavy in progressive order [in other words, start with the light\ndrugs, and progress to heavier and heavier drugs if the desired effect has not been\nachieved.]\ntreatment of instant vitiation of v, p,k:",
+    "dosha": "pitta",
+    "relation": "aggravates",
+    "symptoms": [
+      "heaviness"
+    ],
+    "category": "disease",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "method of treatment of weak patients:\ntreat the weak patients with drugs which are:\nun-harmful,\nmild,\ndelicate,\nheavy in progressive order [in other words, start with the light\ndrugs, and progress to heavier and heavier drugs if the desired effect has not been\nachieved.]\ntreatment of instant vitiation of v, p,k:",
+    "dosha": "vata",
+    "relation": "aggravates",
+    "symptoms": [
+      "heaviness"
+    ],
+    "category": "disease",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "method of treatment of weak patients:\ntreat the weak patients with drugs which are:\nun-harmful,\nmild,\ndelicate,\nheavy in progressive order [in other words, start with the light\ndrugs, and progress to heavier and heavier drugs if the desired effect has not been\nachieved.]\ntreatment of instant vitiation of v, p,k:",
+    "dosha": "kapha",
+    "relation": "aggravates",
+    "symptoms": [
+      "heaviness"
+    ],
+    "category": "disease",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "aggravators of k + p,\nbuffalo milk: somniates\nimperfect curd: channel blocking\n“gavedukha: reducing diet\nroughening\n“kodo diet”: (fat-reducing)\nsugarcane: diuretics\nyava",
+    "dosha": "pitta",
+    "relation": "associated_with",
+    "symptoms": [
+      "dryness"
+    ],
+    "category": "disease",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "aggravators of k + p,\nbuffalo milk: somniates\nimperfect curd: channel blocking\n“gavedukha: reducing diet\nroughening\n“kodo diet”: (fat-reducing)\nsugarcane: diuretics\nyava",
+    "dosha": "kapha",
+    "relation": "associated_with",
+    "symptoms": [
+      "dryness"
+    ],
+    "category": "disease",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "elephant urine: is salty, beneficial for patients of krimi and kustha and\ncommended for retention of urine and feces, poisons, disorders of k and piles.",
+    "dosha": "kapha",
+    "relation": "associated_with",
+    "symptoms": [
+      "piles",
+      "urinary_disorders"
+    ],
+    "category": "disease",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "[what are the two types?]\n2-types of vatarakta\n2-types of piles 1- type of urustambha\n1- coma",
+    "dosha": "vata",
+    "relation": "associated_with",
+    "symptoms": [
+      "piles",
+      "fainting"
+    ],
+    "category": "general_dosha",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "** if the emetic drug is taken as: sharp, immobile, irritated by one afflicted with\nhunger, having soft bowels and little excitation of k, it acts as purgative.",
+    "dosha": "kapha",
+    "relation": "associated_with",
+    "symptoms": [
+      "excessive_hunger"
+    ],
+    "category": "general_dosha",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "if it is eaten it is vital blood\notherwise it is p (raktapitta).",
+    "dosha": "pitta",
+    "relation": "associated_with",
+    "symptoms": [
+      "bleeding"
+    ],
+    "category": "general_dosha",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "body parts predominant in apya (water element):\nthe liquid, mobile, dull, unctuous, soft and slimy;\nrasa, blood, muscle-fat, k, p [it is surprising -but significant-",
+    "dosha": "pitta",
+    "relation": "associated_with",
+    "symptoms": [
+      "heaviness"
+    ],
+    "category": "general_dosha",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "body parts predominant in apya (water element):\nthe liquid, mobile, dull, unctuous, soft and slimy;\nrasa, blood, muscle-fat, k, p [it is surprising -but significant-",
+    "dosha": "kapha",
+    "relation": "associated_with",
+    "symptoms": [
+      "heaviness"
+    ],
+    "category": "general_dosha",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "[so, p has been put in both water and fire elements], heat, lustre along with\nvision and visual sense.",
+    "dosha": "pitta",
+    "relation": "associated_with",
+    "symptoms": [
+      "burning"
+    ],
+    "category": "general_dosha",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "these are the factors leading to transformation of food: heat, vayu",
+    "dosha": "vata",
+    "relation": "leads_to",
+    "symptoms": [
+      "burning"
+    ],
+    "category": "general_dosha",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "*explanation of/ function of the factors of digestion:\nheat digests\nvayu",
+    "dosha": "vata",
+    "relation": "associated_with",
+    "symptoms": [
+      "burning"
+    ],
+    "category": "general_dosha",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "signs of doshic involvement in blood:\ndue to v, : blood becomes reddish, non-slimy, frothy and thin.",
+    "dosha": "vata",
+    "relation": "associated_with",
+    "symptoms": [
+      "emaciation"
+    ],
+    "category": "general_dosha",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "in the person prthivi, ap, tejas, vayu, akasa and brahman are represented by\nform, moisture, heat, vital breath, pores (including vacant spaces) and inner self\nrespectively. * *",
+    "dosha": "vata",
+    "relation": "associated_with",
+    "symptoms": [
+      "burning"
+    ],
+    "category": "general_dosha",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "in fact, light articles are predominant in properties of vayu (air element) and agni\n(fire element), while the heavy articles are predominant in prthivi (earth element) and\nsoma (ap) (water element).",
+    "dosha": "vata",
+    "relation": "associated_with",
+    "symptoms": [
+      "heaviness"
+    ],
+    "category": "general_dosha",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "general treatment for the v sub-types:\nudana should be led upwards,\napana should be directed downwards,\nsamana should be brought back to the middle [umbilical region] and\nvyana should be moved in all these three directions.",
+    "dosha": "vata",
+    "relation": "leads_to",
+    "symptoms": [
+      "dryness"
+    ],
+    "category": "general_dosha",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "astringent, pacifier of internal\nhemorrhage\nduralabha: p+k alleviator\ngandhapriyangu: pacifying internal hemorrhage and k\nkutaja bark: astringent of k, p, and rakta, and absorbents\nkasmarya (fruit) :",
+    "dosha": "pitta",
+    "relation": "alleviates",
+    "symptoms": [
+      "bleeding"
+    ],
+    "category": "general_dosha",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "astringent, pacifier of internal\nhemorrhage\nduralabha: p+k alleviator\ngandhapriyangu: pacifying internal hemorrhage and k\nkutaja bark: astringent of k, p, and rakta, and absorbents\nkasmarya (fruit) :",
+    "dosha": "kapha",
+    "relation": "alleviates",
+    "symptoms": [
+      "bleeding"
+    ],
+    "category": "general_dosha",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "treatment of k:\nfomentation should be rough - \ntreatment of v located in the stomach (amasaya):\nfomentation should be followed by rough measures\n\ntreatment of k located in colon (pakwasaya):\nfomentation should be followed by unctuous measures\n\nbody parts which should not be fomented:\ntesticles, heart, eyes- should not be fomented, or if necessary, should be mildly\nfomented.",
+    "dosha": "kapha",
+    "relation": "associated_with",
+    "symptoms": [
+      "dryness"
+    ],
+    "category": "general_dosha",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "treatment of k:\nfomentation should be rough - \ntreatment of v located in the stomach (amasaya):\nfomentation should be followed by rough measures\n\ntreatment of k located in colon (pakwasaya):\nfomentation should be followed by unctuous measures\n\nbody parts which should not be fomented:\ntesticles, heart, eyes- should not be fomented, or if necessary, should be mildly\nfomented.",
+    "dosha": "vata",
+    "relation": "associated_with",
+    "symptoms": [
+      "dryness"
+    ],
+    "category": "general_dosha",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "when the physician is assured that the wood is well-\nburnt and smokeless and the entire room is heated by that fire and is\nequipped with fomentable heat, he should admit the patient in, well-\nmassaged with vatahara oil and well-covered with clothes.",
+    "dosha": "vata",
+    "relation": "associated_with",
+    "symptoms": [
+      "burning"
+    ],
+    "category": "general_dosha",
+    "is_treatment_context": false
+  },
+  {
+    "sentence": "the same\nsaline enema and bile of various colors with preparation is prescribed with tender leaves\nis given in great force leading the patient of vata etc., barley and sesamum, suvarcala\npathological to unconsciousness.",
+    "dosha": "vata",
+    "relation": "leads_to",
+    "symptoms": [
+      "fainting"
+    ],
+    "category": "general_dosha",
+    "is_treatment_context": true
+  }
+]
