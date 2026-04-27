@@ -328,7 +328,7 @@ def classify_sentence(sentence):
         "acknowledgement", "editor", "volume", "page ",
         "make this chart", "move these", "look up",
         "see chapter", "see this for recipe",
-    ]
+]
     if any(n in s_lower for n in noise_patterns):
         return False, "rejected_noise", detected_doshas
     

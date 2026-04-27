@@ -13,8 +13,9 @@ from sklearn.model_selection import train_test_split, learning_curve
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.svm import SVC
 from sklearn.metrics import (
-    classification_report, confusion_matrix, 
-    roc_curve, auc, precision_recall_fscore_support
+    classification_report, confusion_matrix,
+    roc_curve, auc, precision_recall_fscore_support,
+    precision_recall_curve, average_precision_score
 )
 from sklearn.preprocessing import label_binarize
 from sklearn.manifold import TSNE
@@ -107,7 +108,7 @@ def prepare_data(samples_per_class=200):
 def plot_confusion_matrix(y_true, y_pred, title, filename):
     cm = confusion_matrix(y_true, y_pred, labels=DOSHAS)
     plt.figure(figsize=(8, 6))
-    sns.heatmap(cm, annot=True, fmt='d', cmap='Blues', 
+    sns.heatmap(cm, annot=True, fmt='d', cmap='Blues',
                 xticklabels=DOSHAS, yticklabels=DOSHAS)
     plt.title(f'Confusion Matrix: {title}', fontsize=14, pad=20)
     plt.xlabel('Predicted Label', fontsize=12)
@@ -115,6 +116,101 @@ def plot_confusion_matrix(y_true, y_pred, title, filename):
     plt.tight_layout()
     plt.savefig(filename, dpi=300)
     plt.close()
+
+
+def plot_pr_curves(y_true_binary, y_scores, title, filename):
+    """
+    Plot Precision-Recall curves per class.
+    More informative than ROC for slightly imbalanced datasets.
+    Average Precision (AP) summarises the curve as a single number.
+    """
+    plt.figure(figsize=(10, 8))
+    colors = ['#1f77b4', '#ff7f0e', '#2ca02c']
+
+    for i, (dosha, color) in enumerate(zip(DOSHAS, colors)):
+        precision, recall, _ = precision_recall_curve(y_true_binary[:, i], y_scores[:, i])
+        ap = average_precision_score(y_true_binary[:, i], y_scores[:, i])
+        plt.plot(recall, precision, color=color, lw=2,
+                 label=f'{dosha.capitalize()} (AP = {ap:.2f})')
+
+    # Baseline: random classifier AP = class prevalence (~0.33 for balanced)
+    plt.axhline(y=1/3, color='gray', linestyle='--', lw=1.5, label='Random Baseline (AP = 0.33)')
+    plt.xlim([0.0, 1.0])
+    plt.ylim([0.0, 1.05])
+    plt.xlabel('Recall', fontsize=12)
+    plt.ylabel('Precision', fontsize=12)
+    plt.title(f'Precision-Recall Curves: {title}', fontsize=14)
+    plt.legend(loc='lower left', fontsize=11)
+    plt.grid(True, alpha=0.3)
+    plt.tight_layout()
+    plt.savefig(filename, dpi=300)
+    plt.close()
+
+
+def run_error_analysis(sentences, y_true, y_pred, model_name, output_file):
+    """
+    Produce a detailed error analysis:
+      - Lists every misclassified sentence
+      - Shows true label vs predicted label
+      - Groups errors by confusion pair (e.g., Vata predicted as Pitta)
+      - Saves a summary bar chart of error distribution
+    """
+    errors = []
+    for sent, true, pred in zip(sentences, y_true, y_pred):
+        if true != pred:
+            errors.append({"sentence": sent, "true": true, "predicted": pred})
+
+    total = len(y_true)
+    n_errors = len(errors)
+    accuracy = (total - n_errors) / total
+
+    print(f"\n{'='*60}")
+    print(f"ERROR ANALYSIS — {model_name}")
+    print(f"{'='*60}")
+    print(f"Total test samples : {total}")
+    print(f"Correct            : {total - n_errors}")
+    print(f"Misclassified      : {n_errors}  ({(n_errors/total)*100:.1f}%)")
+    print(f"Accuracy           : {accuracy:.4f}")
+
+    # Group errors by (true, predicted) confusion pair
+    confusion_pairs = {}
+    for e in errors:
+        key = f"{e['true']} -> {e['predicted']}"
+        confusion_pairs[key] = confusion_pairs.get(key, 0) + 1
+
+    print(f"\nConfusion Pairs (True -> Predicted):")
+    for pair, count in sorted(confusion_pairs.items(), key=lambda x: -x[1]):
+        print(f"  {pair}: {count} errors")
+
+    # Print sample misclassified sentences (up to 5 per confusion pair)
+    print(f"\nSample Misclassified Sentences:")
+    shown = {}
+    for e in errors:
+        key = f"{e['true']} -> {e['predicted']}"
+        if shown.get(key, 0) < 3:     # show max 3 samples per confusion pair
+            print(f"  [{key}]")
+            print(f"    {e['sentence'][:120]}")
+            shown[key] = shown.get(key, 0) + 1
+
+    # Save error distribution bar chart
+    if confusion_pairs:
+        plt.figure(figsize=(10, 5))
+        pairs = list(confusion_pairs.keys())
+        counts = [confusion_pairs[p] for p in pairs]
+        bar_colors = ['#d62728' if p.split(' -> ')[0] != p.split(' -> ')[1] else '#2ca02c' for p in pairs]
+        plt.bar(pairs, counts, color='#d62728', edgecolor='black')
+        plt.title(f'Misclassification Distribution - {model_name}', fontsize=14)
+        plt.xlabel('Confusion Pair (True -> Predicted)', fontsize=12)
+        plt.ylabel('Count', fontsize=12)
+        plt.xticks(rotation=30, ha='right')
+        for i, v in enumerate(counts):
+            plt.text(i, v + 0.1, str(v), ha='center', fontweight='bold')
+        plt.tight_layout()
+        plt.savefig(output_file, dpi=300)
+        plt.close()
+        print(f"  Error chart saved to {output_file}")
+
+    return errors
 
 
 def plot_roc_curves(y_true_binary, y_scores, title, filename):
@@ -155,16 +251,20 @@ def run_svm_and_visualize(X_train, X_test, y_train, y_test):
     macro_metrics = precision_recall_fscore_support(y_test, y_pred, average='macro')
     acc = np.mean(y_pred == y_test)
 
-    # 2. Confusion Matrix & ROC
+    # 2. Confusion Matrix, ROC & PR Curves
     plot_confusion_matrix(y_test, y_pred, "SVM TF-IDF", "vis_svm_confusion_matrix.png")
-    
+
     y_test_encoded = [LABEL_MAP[y] for y in y_test]
     y_test_bin = label_binarize(y_test_encoded, classes=[0, 1, 2])
     # SVM classes order might not match LABEL_MAP strictly. model.classes_ shows mapping
     class_indices = [list(model.classes_).index(d) for d in DOSHAS]
     y_prob_ordered = y_prob[:, class_indices]
-    
+
     plot_roc_curves(y_test_bin, y_prob_ordered, "SVM TF-IDF", "vis_svm_roc_curve.png")
+    plot_pr_curves(y_test_bin, y_prob_ordered, "SVM TF-IDF", "vis_svm_pr_curve.png")
+
+    # 3. Error Analysis
+    run_error_analysis(X_test, y_test, y_pred, "SVM", "vis_svm_error_distribution.png")
 
     # 3. Feature Importance (Top Words)
     plt.figure(figsize=(15, 5))
@@ -272,9 +372,13 @@ def run_bert_inference_and_visualize(X_test, y_test):
     pred_labels = [REVERSE_MAP[p] for p in preds]
     plot_confusion_matrix(y_test, pred_labels, "Fine-Tuned BERT", "vis_bert_confusion_matrix.png")
 
-    # 2. ROC Curves
+    # 2. ROC & PR Curves
     y_test_bin = label_binarize(y_test_encoded, classes=[0, 1, 2])
     plot_roc_curves(y_test_bin, probs, "Fine-Tuned BERT", "vis_bert_roc_curve.png")
+    plot_pr_curves(y_test_bin, probs, "Fine-Tuned BERT", "vis_bert_pr_curve.png")
+
+    # 3. Error Analysis
+    run_error_analysis(X_test, y_test, pred_labels, "BERT", "vis_bert_error_distribution.png")
 
     # 3. t-SNE Embeddings
     print("Computing t-SNE embeddings for BERT...")
@@ -388,6 +492,34 @@ def plot_comparisons(svm_metrics, bert_metrics):
 
     fig2.tight_layout()
     plt.savefig("vis_comp_class_f1.png", dpi=300)
+    plt.close()
+
+    # 4. Comparative Precision-Recall Curves (Side-by-Side)
+    fig3, axes = plt.subplots(1, 2, figsize=(16, 6))
+    colors_list = ['#1f77b4', '#ff7f0e', '#2ca02c']
+
+    for ax, (model_name, y_bin, y_scores) in zip(
+        axes,
+        [("SVM", svm_metrics["bin"], svm_metrics["probs"]),
+         ("BERT", bert_metrics["bin"], bert_metrics["probs"])]
+    ):
+        for i, (dosha, color) in enumerate(zip(DOSHAS, colors_list)):
+            precision, recall, _ = precision_recall_curve(y_bin[:, i], y_scores[:, i])
+            ap = average_precision_score(y_bin[:, i], y_scores[:, i])
+            ax.plot(recall, precision, color=color, lw=2,
+                    label=f'{dosha.capitalize()} (AP={ap:.2f})')
+        ax.axhline(y=1/3, color='gray', linestyle='--', lw=1.5, label='Baseline')
+        ax.set_title(f'Precision-Recall: {model_name}', fontsize=13)
+        ax.set_xlabel('Recall', fontsize=11)
+        ax.set_ylabel('Precision', fontsize=11)
+        ax.legend(loc='lower left', fontsize=10)
+        ax.set_xlim([0.0, 1.0])
+        ax.set_ylim([0.0, 1.05])
+        ax.grid(True, alpha=0.3)
+
+    fig3.suptitle('Comparative Precision-Recall Curves (SVM vs BERT)', fontsize=14, fontweight='bold')
+    fig3.tight_layout()
+    plt.savefig("vis_comp_pr_curves.png", dpi=300)
     plt.close()
 
     print("All visualizations saved successfully!")
